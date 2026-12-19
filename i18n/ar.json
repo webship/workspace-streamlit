@@ -1,0 +1,12 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos):": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` runs pip with its Python, `--python": "` يشغّل pip ببايثون التطبيق، و`--python",
+  "` says what the app is; `--pip": "` يعرض ما هو التطبيق؛ `--pip",
+  "` sets up webship-js with the Streamlit step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Streamlit؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-streamlit-project.sh": "`bash cmd-streamlit-project.sh",
+  "`bash cmd-tools-streamlit-cli.sh": "`bash cmd-tools-streamlit-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "a DDEV project of type generic (the web container capped at 1 GB) runs the app as a daemon at https://": "مشروع DDEV من النوع generic (حاوية الويب محدودة بـ 1 GB) يشغّل التطبيق كخدمة خلفية على https://",
+  "Streamlit": "Streamlit",
+  "A builder for Python data apps of the Streamlit framework (the test app of its step pack), and the tools of its container": "منشئ لتطبيقات البيانات بلغة بايثون في إطار Streamlit (تطبيق الاختبار من حزمة خطواته)، وأدوات حاويته"
+}
