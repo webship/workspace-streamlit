@@ -1,0 +1,10 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos):",
+  "` runs pip with its Python, `--python",
+  "` says what the app is; `--pip",
+  "` sets up webship-js with the Streamlit step pack; `--run` runs the suite.",
+  "`bash cmd-streamlit-project.sh",
+  "`bash cmd-tools-streamlit-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "a DDEV project of type generic (the web container capped at 1 GB) runs the app as a daemon at https://"
+]
