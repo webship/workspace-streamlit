@@ -85,7 +85,7 @@ When I expand the "About this data" section
 Then the "About this data" section should show "made up"
 Given I note how many times the app has run
 Then the app should not have run since then
-When I submit the form with the "Place order" button
+When I send the form with its "Place order" button
 Then the app should have run 1 time since then
 ```
 

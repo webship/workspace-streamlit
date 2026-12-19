@@ -29,10 +29,10 @@
 ^(?:I |we )?send a ([A-Z]+) request to "([^"]+)" with form data:$
 ^(?:I |we )?send a ([A-Z]+) request to "([^"]+)" with values:$
 ^(?:I |we )?send a ([A-Z]+) request to "([^"]+)"$
+^(?:I |we )?send the form with its "([^"]*)" button$
 ^(?:I |we )?set header "([^"]*)" with value "([^"]*)"$
 ^(?:I |we )?set the "([^"]*)" slider to "([^"]*)"$
 ^(?:I |we )?show the "([^"]*)" tab of the app$
-^(?:I |we )?submit the form with the "([^"]*)" button$
 ^(?:I |we )?take "([^"]*)" out of the "([^"]*)" uploader$
 ^(?:I |we )?type the date "([^"]*)" into the "([^"]*)" date field$
 ^(?:I |we )?upload "([^"]*)" with the "([^"]*)" uploader$

@@ -27,7 +27,7 @@ Feature: The app answers, its pages open, and its widgets, form and data work
     And the app has finished running
     When I enter "Acme" in the "Customer" text box
     And I pick "Notebook" in the "Product" drop-down
-    And I submit the form with the "Place order" button
+    And I send the form with its "Place order" button
     Then the app should show the success message "Order placed: 1 x Notebook for Acme."
 
   Scenario: The data grid holds the sales
